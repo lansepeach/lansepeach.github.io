@@ -1,0 +1,415 @@
+<!doctype html><html lang=zh-Hans class="font-gated font-loading"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color content="#4c89bf"><style>html,body{overflow-x:hidden !important;scrollbar-width:none !important}html{overflow-y:scroll !important;scrollbar-gutter:stable !important}html::-webkit-scrollbar,body::-webkit-scrollbar,::-webkit-scrollbar{width:0 !important;height:0 !important}html::-webkit-scrollbar-track,body::-webkit-scrollbar-track,::-webkit-scrollbar-track{background:0 0 !important}html.font-loading,html.font-loading body{overflow:hidden !important}html.font-loading #index,html.font-loading .search-overlay{opacity:0}.site-font-loader{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,rgba(248,252,255,.98),rgba(239,247,255,.96));transition:opacity .28s ease,visibility .28s ease}.site-font-loader::before{content:"";width:42px;height:42px;border:3px solid rgba(76,137,191,.18);border-top-color:rgba(76,137,191,.78);border-radius:50%;animation:page-transition-spin .72s linear infinite}html:not(.font-loading) .site-font-loader{opacity:0;visibility:hidden;pointer-events:none}@keyframes page-transition-spin{to{transform:rotate(360deg)}}</style><title>Python 基础入门：数据类型、逻辑值、字符串、列表、元组与字典 | 蓝色peach's blog</title><meta name=description content="一个空想家的日常博客"><meta name=keywords content="蓝色peach,博客,淮南,互联网,计算机科学"><link rel=icon href=/images/favicon.png><link rel=preconnect href=https://cdn-font.hyperos.mi.com crossorigin><link rel=preconnect href=https://cdn-file.hyperos.mi.com crossorigin><link rel=stylesheet href="https://cdn-font.hyperos.mi.com/font/css?family=MiSans_VF:VF:Chinese_Simplify,Latin&amp;display=block"><style>:root{--site-font-family:"MiSans VF"}</style><link rel=alternate type=application/rss+xml href=https://lansepeach.github.io/index.xml title="蓝色peach's blog"><link rel=stylesheet href=/theme/akinapro/style.css><link rel=stylesheet href=/theme/akinapro/highlight/highlight.min.css><link rel=stylesheet href=/theme/akinapro/highlight/github.min.css><script src=/theme/akinapro/highlight/highlight.min.js></script><link rel=stylesheet href=/css/wp-final.min.css><link rel=stylesheet href=/css/main.min.css></head><body data-rsssl=1 class="wp-singular post-template-default single single-post postid-1181 single-format-standard wp-theme-AkinaPro-master"><div class=site-font-loader aria-hidden=true></div><section id=index><div id=mo-nav class=mobile-panel aria-hidden=true inert><div class=mo_header_img><img src=/images/avatar.jpg alt="蓝色peach's blog" loading=eager decoding=async data-image-retry data-image-fallback=/images/missing-image.svg></div><div class=mo_header_title><a class=author_local><i class=iconfont>&#xe622;</i> AnHui.HuaiNan</a><a>蓝色peach's blog</a></div><div class=mo_header_info><a>我很感谢那些爱过我的人.</a></div><div class=search-box><input class=text-input type=search placeholder=搜索... aria-label=站内搜索></div><div class=menu-menu-1-container><ul class=menu><li><a href=/>首页</a></li><li><a href=http://www.lansepeach.cn>引导页</a></li><li><a href=http://pan.lansepeach.cn:5212>私有云</a></li><li><a href=/ditu/>网站地图</a></li><li><a href=/about/>I’m 蓝色peach</a></li><li><a href=/youlian/>友链</a></li><li><a href=/message/>留言板</a></li></ul></div></div><div class=openNav><button class="iconflat nav-toggle" type=button aria-label=打开菜单 aria-controls=mo-nav aria-expanded=false data-toggle-menu><span class=icon></span></button><div class=site-branding><div class=site-title><a href=/><img src=/images/logo.png alt="蓝色peach's blog" loading=eager decoding=async fetchpriority=high data-image-retry data-image-fallback=/images/missing-image.svg></a></div></div></div><div id=page class="site wrapper"><header class=site-header role=banner><div class=site-top><div class=site-branding><div class=site-title><a href=/><img src=/images/logo.png alt="蓝色peach's blog" loading=eager decoding=async fetchpriority=high data-image-retry data-image-fallback=/images/missing-image.svg></a></div></div><div class=searchbox><button class="js-toggle-search iconsearch search-toggle iconfont" type=button aria-label=搜索 data-toggle-search>&#xe6a2;</button></div><div class=lower><nav><ul class=menu><li><a href=/>首页</a></li><li><a href=http://www.lansepeach.cn>引导页</a></li><li><a href=http://pan.lansepeach.cn:5212>私有云</a></li><li class=menu-item-has-children><a href=/ditu/>网站地图</a><ul class=sub-menu><li><a href=/archives/>归档</a></li></ul></li><li><a href=/about/>I’m 蓝色peach</a></li><li><a href=/youlian/>友链</a></li><li><a href=/message/>留言板</a></li></ul></nav></div><nav id=topMenu class=menu_click><div></div><i class=i_1></i><i class=i_2></i></nav></div></header><div class=blank></div><div class=headertop><div id=centerbg_single style=background-image:url(/uploads/2017/11/161004110411-4.jpg)><div class=focusinfo><div class=header-info_single><h1 class=entry-title>Python 基础入门：数据类型、逻辑值、字符串、列表、元组与字典</h1><span class=entry-title-info>2026-06-02 -
+468 Views -
+0 Goods -
+<a href=/archives/1181/#comments>0 条评论</a></span></div></div></div></div><div id=content class=site-content><div id=primary class=content-area><main id=main class=site-main role=main><article id=post-1181 class="post-1181 post type-post status-publish format-standard hentry category-4"><div class=entry-content><p></p><blockquote class=wp-block-quote><p><em><strong>摘要：本文整理了 Python 入门阶段最核心的基础知识：数据类型、逻辑值、字符串、列表与元组、字典，并补充集合、实战案例和速查表。适合零基础学习者快速上手，也适合有基础的同学查漏补缺。</strong></em></p></blockquote><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>前言</h2><p>Python 是当下非常流行的编程语言之一，以简洁、易读、上手快著称。</p><p>但再简单的语言，基础概念也需要扎实掌握。本文将 Python 入门阶段最常用的数据类型和相关操作整理成一篇复习文章，主要涵盖：</p><ul class=wp-block-list><li>📦 数据类型总览</li><li>✅ 逻辑值与布尔运算</li><li>📝 字符串操作</li><li>📋 列表与元组</li><li>🔢 集合</li><li>📖 字典</li><li>🧪 实战小案例</li><li>🚀 万能速查表</li></ul><p>每个知识点都配有 <strong>代码示例、解释说明和速查表</strong>，方便随时回顾。</p><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>适合读者</h2><p>本文适合：</p><ul class=wp-block-list><li>刚开始学习 Python 的零基础同学</li><li>学过一点 Python，但基础概念不够清晰的同学</li><li>想快速复习 Python 常用数据类型的同学</li><li>准备做 Python 入门笔记或面试复习的同学</li></ul><hr class="wp-block-separator has-alpha-channel-opacity"><h1 class=wp-block-heading>一、数据类型总览</h1><p>Python 中一切皆对象，每个对象都有自己的类型。</p><p>常用数据类型如下：</p><figure class=wp-block-table><table class=has-fixed-layout><thead><tr><th>类型</th><th>示例</th><th>可变性</th><th>典型用途</th></tr></thead><tbody><tr><td><code>int</code></td><td><code>42</code></td><td>不可变</td><td>整数计算</td></tr><tr><td><code>float</code></td><td><code>3.14</code></td><td>不可变</td><td>小数计算</td></tr><tr><td><code>complex</code></td><td><code>3 + 4j</code></td><td>不可变</td><td>复数计算</td></tr><tr><td><code>bool</code></td><td><code>True / False</code></td><td>不可变</td><td>逻辑判断</td></tr><tr><td><code>str</code></td><td><code>"hello"</code></td><td>不可变</td><td>文本处理</td></tr><tr><td><code>list</code></td><td><code>[1, 2, 3]</code></td><td><strong>可变</strong></td><td>存储一组有序数据</td></tr><tr><td><code>tuple</code></td><td><code>(1, 2, 3)</code></td><td>不可变</td><td>存储固定数据</td></tr><tr><td><code>set</code></td><td><code>{1, 2, 3}</code></td><td><strong>可变</strong></td><td>去重与集合运算</td></tr><tr><td><code>dict</code></td><td><code>{"k": "v"}</code></td><td><strong>可变</strong></td><td>键值对存储</td></tr><tr><td><code>NoneType</code></td><td><code>None</code></td><td>不可变</td><td>表示“空值”</td></tr></tbody></table></figure><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>1.1 可变 vs 不可变</h2><p>这是 Python 中非常重要的概念。</p><p>在 Python 中，变量更像是贴在对象上的“标签”，而不是固定的盒子。</p><ul class=wp-block-list><li><strong>不可变类型</strong>：修改时通常会创建新对象，例如 <code>int</code>、<code>float</code>、<code>bool</code>、<code>str</code>、<code>tuple</code></li><li><strong>可变类型</strong>：可以在原对象上修改，例如 <code>list</code>、<code>dict</code>、<code>set</code></li></ul><p>示例：</p><pre class=wp-block-code><code># 不可变类型：修改后会创建新对象
+s = "hello"
+old_id = id(s)
+
+s = s + " world"
+new_id = id(s)
+
+print(old_id == new_id)  # False，说明 s 指向了一个新对象</code></pre><pre class=wp-block-code><code># 可变类型：可以在原对象上修改
+lst = [1, 2, 3]
+old_id = id(lst)
+
+lst.append(4)
+new_id = id(lst)
+
+print(old_id == new_id)  # True，说明还是同一个列表对象</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>1.2 类型转换</h2><p>Python 提供了很多常用的类型转换函数。</p><pre class=wp-block-code><code>int("123")          # 字符串 → 整数      123
+str(123)            # 整数 → 字符串      "123"
+float("3.14")       # 字符串 → 浮点数    3.14
+list("abc")         # 字符串 → 列表      ['a', 'b', 'c']
+tuple([1, 2, 3])    # 列表 → 元组        (1, 2, 3)
+set([1, 2, 2, 3])   # 列表 → 集合        {1, 2, 3}
+dict([("a", 1)])    # 列表 → 字典        {'a': 1}</code></pre><p>需要注意的是，并不是所有内容都能转换成功。</p><pre class=wp-block-code><code>int("123")     # 正确
+int("abc")     # 报错：ValueError</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>1.3 类型检查</h2><p>查看对象类型可以使用 <code>type()</code>，判断对象是否属于某种类型推荐使用 <code>isinstance()</code>。</p><pre class=wp-block-code><code>x = 10
+
+type(x)                      # <class 'int'>
+isinstance(x, int)           # True
+isinstance(x, (int, float))  # True</code></pre><p>推荐使用：</p><pre class=wp-block-code><code>isinstance(x, int)</code></pre><p>而不是直接比较：</p><pre class=wp-block-code><code>type(x) == int</code></pre><p>因为 <code>isinstance()</code> 更灵活，也能处理继承关系。</p><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>1.4 <code>input()</code> 返回的是字符串</h2><p>初学者经常遇到一个问题：输入的是数字，但程序却不能直接计算。</p><p>原因是：<code>input()</code> 得到的内容永远是字符串。</p><pre class=wp-block-code><code>age = input("请输入年龄：")
+print(type(age))  # <class 'str'></code></pre><p>如果要做数学计算，需要先转换类型：</p><pre class=wp-block-code><code>age = input("请输入年龄：")
+age = int(age)
+
+print(age + 1)</code></pre><p>也可以写成一行：</p><pre class=wp-block-code><code>age = int(input("请输入年龄："))
+print(age + 1)</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>1.5 布尔值的陷阱</h2><p>以下值转换为 <code>bool</code> 时通常是 <code>False</code>：</p><pre class=wp-block-code><code>bool(0)        # False    数字零
+bool(0.0)      # False    浮点数零
+bool("")       # False    空字符串
+bool([])       # False    空列表
+bool(())       # False    空元组
+bool({})       # False    空字典
+bool(set())    # False    空集合
+bool(None)     # False    空值</code></pre><p>以下值通常是 <code>True</code>：</p><pre class=wp-block-code><code>bool(-1)        # True     非零数字
+bool("0")       # True     非空字符串
+bool("False")   # True     非空字符串
+bool([0])       # True     非空列表，即使里面是 0</code></pre><blockquote class=wp-block-quote><p><strong>口诀：零、空、None 是假的；非零、非空通常是真的。</strong></p></blockquote><hr class="wp-block-separator has-alpha-channel-opacity"><h1 class=wp-block-heading>二、逻辑值：布尔值</h1><p>布尔值是程序做判断的基础，只有两个值：</p><pre class=wp-block-code><code>True
+False</code></pre><p>注意首字母必须大写：</p><pre class=wp-block-code><code>True     # 正确
+False    # 正确
+
+true     # 错误
+false    # 错误</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>2.1 比较运算符</h2><pre class=wp-block-code><code>x = 10
+
+x == 10    # True     等于
+x != 5     # True     不等于
+x > 5      # True     大于
+x < 5      # False    小于
+x >= 10    # True     大于等于
+x <= 9     # False    小于等于</code></pre><blockquote class=wp-block-quote><p>⚠️ <strong>易错点</strong>：<code>=</code> 是赋值，<code>==</code> 才是比较。</p></blockquote><p>示例：</p><pre class=wp-block-code><code>x = 10      # 把 10 赋值给 x
+x == 10     # 判断 x 是否等于 10</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>2.2 逻辑运算符</h2><p>Python 中常用的逻辑运算符有三个：</p><pre class=wp-block-code><code>and
+or
+not</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h3 class=wp-block-heading>and：并且</h3><p><code>and</code> 表示“并且”，要求所有条件都为真，结果才是真。</p><p>口诀：</p><blockquote class=wp-block-quote><p><strong>全真才真，一假即假。</strong></p></blockquote><pre class=wp-block-code><code>True and True     # True
+True and False    # False
+False and True    # False
+False and False   # False</code></pre><p>示例：</p><pre class=wp-block-code><code>age = 20
+score = 80
+
+if age >= 18 and score >= 60:
+    print("通过")</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h3 class=wp-block-heading>or：或者</h3><p><code>or</code> 表示“或者”，只要有一个条件为真，结果就是真。</p><p>口诀：</p><blockquote class=wp-block-quote><p><strong>一真即真，全假才假。</strong></p></blockquote><pre class=wp-block-code><code>True or True      # True
+True or False     # True
+False or True     # True
+False or False    # False</code></pre><p>示例：</p><pre class=wp-block-code><code>vip = True
+coupon = False
+
+if vip or coupon:
+    print("可以享受优惠")</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h3 class=wp-block-heading>not：取反</h3><p><code>not</code> 表示取反。</p><pre class=wp-block-code><code>not True     # False
+not False    # True</code></pre><p>示例：</p><pre class=wp-block-code><code>is_login = False
+
+if not is_login:
+    print("请先登录")</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>2.3 逻辑运算符优先级</h2><p>逻辑运算符的优先级为：</p><pre class=wp-block-code><code>not > and > or</code></pre><p>也就是说：</p><pre class=wp-block-code><code>not False and False</code></pre><p>会先计算：</p><pre class=wp-block-code><code>(not False) and False</code></pre><p>不确定优先级时，建议直接加括号：</p><pre class=wp-block-code><code>if (age > 18) and (score >= 60):
+    print("通过")</code></pre><p>加括号不仅不容易出错，也能让代码更清晰。</p><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>2.4 实战：闰年判断</h2><p>闰年规则：</p><ol class=wp-block-list><li>能被 4 整除，并且不能被 100 整除</li><li>或者能被 400 整除</li></ol><p>代码如下：</p><pre class=wp-block-code><code>year = 2024
+
+is_leap = (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0)
+
+print(is_leap)  # True</code></pre><p>拆解逻辑：</p><pre class=wp-block-code><code>2024 能被 4 整除吗？      → True
+2024 不能被 100 整除吗？  → True
+True and True            → True
+
+2024 能被 400 整除吗？    → False
+
+True or False            → True</code></pre><p>所以，2024 是闰年。</p><blockquote class=wp-block-quote><p>💡 这里用到了 <code>%</code> 取余运算符，<code>2024 % 100</code> 的结果是余数 <code>24</code>，不是商。</p></blockquote><hr class="wp-block-separator has-alpha-channel-opacity"><h1 class=wp-block-heading>三、字符串：<code>str</code></h1><p>字符串是 Python 中处理文本的核心数据类型。</p><p>字符串有三个重要特点：</p><ul class=wp-block-list><li>用引号包裹</li><li>有顺序，可以索引和切片</li><li>不可变</li></ul><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>3.1 创建字符串</h2><pre class=wp-block-code><code>s1 = 'hello'            # 单引号
+s2 = "hello"            # 双引号
+s3 = "I'm OK"           # 包含单引号时，可以用双引号
+s4 = '他说"你好"'        # 包含双引号时，可以用单引号
+
+s5 = '''多行
+文本'''                  # 三引号支持换行
+
+s6 = r"C:\new\test"     # r 前缀：原始字符串，\ 不转义</code></pre><p>单引号和双引号本质上没有区别，主要看哪种写起来更方便。</p><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>3.2 转义字符</h2><p>常见转义字符如下：</p><figure class=wp-block-table><table class=has-fixed-layout><thead><tr><th>写法</th><th>含义</th></tr></thead><tbody><tr><td><code>\n</code></td><td>换行</td></tr><tr><td><code>\t</code></td><td>Tab 键</td></tr><tr><td><code>\\</code></td><td>反斜杠 <code>\</code></td></tr><tr><td><code>\'</code></td><td>单引号</td></tr><tr><td><code>\"</code></td><td>双引号</td></tr></tbody></table></figure><p>示例：</p><pre class=wp-block-code><code>print("hello\nworld")</code></pre><p>输出：</p><pre class=wp-block-code><code>hello
+world</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>3.3 索引与切片</h2><p>字符串就像排队，每个字符都有编号。</p><pre class=wp-block-code><code>  H   e   l   l   o
+  0   1   2   3   4
+ -5  -4  -3  -2  -1</code></pre><p>示例：</p><pre class=wp-block-code><code>s = "Hello, Python!"
+
+s[0]       # 'H'，第一个字符
+s[-1]      # '!'，最后一个字符
+s[0:5]     # 'Hello'，索引 0 到 4，不包含 5
+s[:5]      # 'Hello'，从开头取到索引 4
+s[7:]      # 'Python!'，从索引 7 取到末尾
+s[::-1]    # '!nohtyP ,olleH'，反转字符串</code></pre><p>切片语法：</p><pre class=wp-block-code><code>字符串[开始:结束:步长]</code></pre><p>切片三规则：</p><ol class=wp-block-list><li>包含开始位置</li><li>不包含结束位置</li><li>步长默认是 <code>1</code></li></ol><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>3.4 字符串常用操作</h2><h3 class=wp-block-heading>拼接</h3><pre class=wp-block-code><code>"Hello" + " " + "World"    # "Hello World"</code></pre><h3 class=wp-block-heading>重复</h3><pre class=wp-block-code><code>"哈" * 3    # "哈哈哈"</code></pre><h3 class=wp-block-heading>包含判断</h3><pre class=wp-block-code><code>"Py" in "Python"          # True
+"Java" not in "Python"    # True</code></pre><h3 class=wp-block-heading>长度</h3><pre class=wp-block-code><code>len("hello")    # 5</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>3.5 字符串常用方法</h2><pre class=wp-block-code><code>s = "  Hello, Python!  "</code></pre><h3 class=wp-block-heading>大小写</h3><pre class=wp-block-code><code>s.upper()    # "  HELLO, PYTHON!  "
+s.lower()    # "  hello, python!  "</code></pre><h3 class=wp-block-heading>去除两边空白</h3><pre class=wp-block-code><code>s.strip()    # "Hello, Python!"</code></pre><h3 class=wp-block-heading>查找</h3><pre class=wp-block-code><code>s.find("Py")     # 9，找不到返回 -1
+s.count("l")     # 2，统计出现次数</code></pre><h3 class=wp-block-heading>替换</h3><pre class=wp-block-code><code>s.replace("Python", "World")    # "  Hello, World!  "</code></pre><h3 class=wp-block-heading>分割与拼接</h3><pre class=wp-block-code><code>"apple,banana".split(",")          # ['apple', 'banana']
+",".join(["apple", "banana"])      # "apple,banana"</code></pre><h3 class=wp-block-heading>判断</h3><pre class=wp-block-code><code>"123".isdigit()             # True，是否全是数字
+"abc".isalpha()             # True，是否全是字母
+"hello.py".endswith(".py")  # True，是否以 .py 结尾</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>3.6 字符串格式化：推荐 f-string</h2><p>在 Python 中，推荐使用 f-string 进行字符串格式化。</p><pre class=wp-block-code><code>name = "张三"
+age = 25
+
+print(f"我叫{name}，今年{age}岁")
+print(f"明年{age + 1}岁")</code></pre><p>输出：</p><pre class=wp-block-code><code>我叫张三，今年25岁
+明年26岁</code></pre><p>保留小数位：</p><pre class=wp-block-code><code>pi = 3.14159
+
+print(f"圆周率：{pi:.2f}")</code></pre><p>输出：</p><pre class=wp-block-code><code>圆周率：3.14</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h1 class=wp-block-heading>四、列表与元组</h1><p>列表和元组都可以用来存储一组数据。</p><p>它们最大的区别是：</p><ul class=wp-block-list><li>列表可以修改</li><li>元组不可以修改</li></ul><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>4.1 核心区别</h2><figure class=wp-block-table><table class=has-fixed-layout><thead><tr><th>对比项</th><th>列表 <code>list</code></th><th>元组 <code>tuple</code></th></tr></thead><tbody><tr><td>符号</td><td><code>[1, 2, 3]</code></td><td><code>(1, 2, 3)</code></td></tr><tr><td>可变性</td><td>✅ 可增删改</td><td>❌ 不可修改</td></tr><tr><td>速度</td><td>相对较慢</td><td>相对较快</td></tr><tr><td>适用场景</td><td>数据经常变化</td><td>数据固定不变</td></tr></tbody></table></figure><p>可以这样理解：</p><pre class=wp-block-code><code>列表 = 购物清单 🛒
+可以随时添加、删除、修改。
+
+元组 = 身份证信息 🪪
+确定后通常不再修改。</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>4.2 共同点：索引和切片</h2><p>列表和元组都支持索引、切片、求长度和遍历。</p><pre class=wp-block-code><code>lst = ["苹果", "香蕉", "橘子", "西瓜"]
+tup = ("苹果", "香蕉", "橘子", "西瓜")</code></pre><p>列表操作：</p><pre class=wp-block-code><code>lst[0]       # "苹果"
+lst[-1]      # "西瓜"
+lst[1:3]     # ["香蕉", "橘子"]
+len(lst)     # 4</code></pre><p>元组操作：</p><pre class=wp-block-code><code>tup[0]       # "苹果"
+tup[-1]      # "西瓜"
+tup[1:3]     # ("香蕉", "橘子")
+len(tup)     # 4</code></pre><p>遍历：</p><pre class=wp-block-code><code>for item in lst:
+    print(item)
+
+for item in tup:
+    print(item)</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>4.3 列表独有操作</h2><h3 class=wp-block-heading>增加元素</h3><pre class=wp-block-code><code>lst = [1, 2, 3]
+
+lst.append(4)        # [1, 2, 3, 4]
+lst.insert(0, 0)     # [0, 1, 2, 3, 4]
+lst.extend([5, 6])   # [0, 1, 2, 3, 4, 5, 6]</code></pre><p>说明：</p><figure class=wp-block-table><table class=has-fixed-layout><thead><tr><th>方法</th><th>作用</th></tr></thead><tbody><tr><td><code>append()</code></td><td>在末尾追加一个元素</td></tr><tr><td><code>insert()</code></td><td>在指定位置插入元素</td></tr><tr><td><code>extend()</code></td><td>批量追加多个元素</td></tr></tbody></table></figure><hr class="wp-block-separator has-alpha-channel-opacity"><h3 class=wp-block-heading>删除元素</h3><pre class=wp-block-code><code>lst = [1, 2, 3, 4, 5]
+
+lst.remove(3)    # 按值删除第一个匹配项
+lst.pop()        # 删除并返回最后一个元素
+lst.pop(0)       # 删除并返回指定位置元素
+del lst[0]       # 删除指定位置元素
+lst.clear()      # 清空列表</code></pre><p>示例：</p><pre class=wp-block-code><code>lst = [1, 2, 3, 4, 5]
+
+x = lst.pop()
+print(x)     # 5
+print(lst)   # [1, 2, 3, 4]</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h3 class=wp-block-heading>修改元素</h3><pre class=wp-block-code><code>lst = [1, 2, 3]
+
+lst[0] = 10
+
+print(lst)    # [10, 2, 3]</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h3 class=wp-block-heading>排序</h3><pre class=wp-block-code><code>lst = [3, 1, 4, 1, 5]
+
+lst.sort()
+print(lst)    # [1, 1, 3, 4, 5]</code></pre><p>降序：</p><pre class=wp-block-code><code>lst.sort(reverse=True)
+print(lst)    # [5, 4, 3, 1, 1]</code></pre><p>使用 <code>sorted()</code> 返回新列表，不修改原列表：</p><pre class=wp-block-code><code>lst = [3, 1, 4, 1, 5]
+
+new_lst = sorted(lst)
+
+print(new_lst)    # [1, 1, 3, 4, 5]
+print(lst)        # [3, 1, 4, 1, 5]</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>4.4 列表推导式</h2><p>列表推导式可以用一行代码生成列表。</p><p>传统写法：</p><pre class=wp-block-code><code>squares = []
+
+for x in range(5):
+    squares.append(x ** 2)
+
+print(squares)    # [0, 1, 4, 9, 16]</code></pre><p>推导式写法：</p><pre class=wp-block-code><code>squares = [x ** 2 for x in range(5)]
+
+print(squares)    # [0, 1, 4, 9, 16]</code></pre><p>带条件筛选：</p><pre class=wp-block-code><code>evens = [x for x in range(10) if x % 2 == 0]
+
+print(evens)    # [0, 2, 4, 6, 8]</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>4.5 元组独有操作</h2><h3 class=wp-block-heading>元组解包</h3><pre class=wp-block-code><code>t = (1, 2, 3)
+
+a, b, c = t
+
+print(a)    # 1
+print(b)    # 2
+print(c)    # 3</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h3 class=wp-block-heading>交换变量</h3><p>Python 中可以非常优雅地交换两个变量：</p><pre class=wp-block-code><code>x = 10
+y = 20
+
+x, y = y, x
+
+print(x)    # 20
+print(y)    # 10</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h3 class=wp-block-heading>使用 <code>*</code> 收集多余元素</h3><pre class=wp-block-code><code>a, *b = (1, 2, 3, 4)
+
+print(a)    # 1
+print(b)    # [2, 3, 4]</code></pre><p>也可以这样：</p><pre class=wp-block-code><code>a, *b, c = (1, 2, 3, 4, 5)
+
+print(a)    # 1
+print(b)    # [2, 3, 4]
+print(c)    # 5</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>4.6 单元素元组必须加逗号</h2><p>这是一个非常容易出错的点。</p><pre class=wp-block-code><code>x = (1)
+print(type(x))    # <class 'int'></code></pre><p>如果想创建单元素元组，必须加逗号：</p><pre class=wp-block-code><code>x = (1,)
+print(type(x))    # <class 'tuple'></code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>4.7 元组不可变的一个小陷阱</h2><p>元组不可变，指的是元组中元素的“引用”不能变。</p><p>但如果元组里面放的是可变对象，比如列表，列表内部仍然可以修改。</p><pre class=wp-block-code><code>t = (1, 2, [3, 4])
+
+t[2].append(5)
+
+print(t)    # (1, 2, [3, 4, 5])</code></pre><p>不能这样修改：</p><pre class=wp-block-code><code>t[0] = 100    # 报错：TypeError</code></pre><p>但可以修改元组内部列表的内容：</p><pre class=wp-block-code><code>t[2].append(5)    # 可以</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>4.8 列表和元组互相转换</h2><pre class=wp-block-code><code>list((1, 2, 3))      # [1, 2, 3]
+tuple([1, 2, 3])     # (1, 2, 3)</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h1 class=wp-block-heading>五、集合：<code>set</code></h1><p>集合是一种无序、不重复的数据结构。</p><p>它最大的特点是：</p><blockquote class=wp-block-quote><p><strong>自动去重。</strong></p></blockquote><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>5.1 创建集合</h2><pre class=wp-block-code><code>s = {1, 2, 3}
+print(s)    # {1, 2, 3}</code></pre><p>列表去重：</p><pre class=wp-block-code><code>nums = [1, 2, 2, 3, 3, 3]
+
+unique_nums = set(nums)
+
+print(unique_nums)    # {1, 2, 3}</code></pre><p>注意：空集合不能写 <code>{}</code>。</p><pre class=wp-block-code><code>empty_dict = {}      # 空字典
+empty_set = set()    # 空集合</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>5.2 集合常用操作</h2><pre class=wp-block-code><code>s = {1, 2, 3}
+
+s.add(4)       # 添加元素
+s.remove(2)    # 删除元素，元素不存在会报错
+s.discard(5)   # 删除元素，元素不存在不会报错
+
+print(s)</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>5.3 集合运算</h2><pre class=wp-block-code><code>a = {1, 2, 3}
+b = {3, 4, 5}</code></pre><h3 class=wp-block-heading>并集</h3><pre class=wp-block-code><code>a | b    # {1, 2, 3, 4, 5}</code></pre><h3 class=wp-block-heading>交集</h3><pre class=wp-block-code><code>a & b    # {3}</code></pre><h3 class=wp-block-heading>差集</h3><pre class=wp-block-code><code>a - b    # {1, 2}</code></pre><h3 class=wp-block-heading>对称差集</h3><pre class=wp-block-code><code>a ^ b    # {1, 2, 4, 5}</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h1 class=wp-block-heading>六、字典：<code>dict</code></h1><p>字典是 Python 中非常灵活、非常常用的数据结构。</p><p>它通过 <strong>键 Key</strong> 查找 <strong>值 Value</strong>。</p><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>6.1 基本概念</h2><pre class=wp-block-code><code>person = {
+    "name": "张三",
+    "age": 25,
+    "city": "北京"
+}</code></pre><p>可以理解为：</p><pre class=wp-block-code><code>┌──────────┬──────────┐
+│   键 Key  │ 值 Value │
+├──────────┼──────────┤
+│  "name"  │  "张三"   │
+│  "age"   │   25     │
+│  "city"  │  "北京"   │
+└──────────┴──────────┘</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>6.2 字典的键有什么要求？</h2><p>字典的键必须是可哈希对象。</p><p>入门阶段可以简单理解为：</p><ul class=wp-block-list><li>字符串可以作为键</li><li>数字可以作为键</li><li>元组通常可以作为键</li><li>列表、字典、集合不能作为键</li></ul><p>示例：</p><pre class=wp-block-code><code>d = {
+    "name": "张三",
+    1: "编号",
+    (2024, 1): "日期"
+}</code></pre><p>错误示例：</p><pre class=wp-block-code><code># d[[1, 2]] = "不能用列表当键"    # TypeError</code></pre><p>实际开发中，字典的键最常用的还是字符串。</p><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>6.3 创建字典</h2><pre class=wp-block-code><code>d1 = {"name": "张三", "age": 25}
+
+d2 = dict(name="张三", age=25)
+
+d3 = {}
+
+d4 = dict.fromkeys(["a", "b"], 0)</code></pre><p>输出：</p><pre class=wp-block-code><code>print(d4)    # {'a': 0, 'b': 0}</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>6.4 取值</h2><pre class=wp-block-code><code>d = {"name": "张三", "age": 25}
+
+d["name"]              # "张三"
+d.get("name")          # "张三"
+d.get("email")         # None
+d.get("email", "无")   # "无"</code></pre><p>两种取值方式的区别：</p><figure class=wp-block-table><table class=has-fixed-layout><thead><tr><th>写法</th><th>键不存在时</th></tr></thead><tbody><tr><td><code>d["key"]</code></td><td>报错 <code>KeyError</code></td></tr><tr><td><code>d.get("key")</code></td><td>返回 <code>None</code></td></tr><tr><td><code>d.get("key", 默认值)</code></td><td>返回指定默认值</td></tr></tbody></table></figure><p>判断键是否存在：</p><pre class=wp-block-code><code>"name" in d     # True
+"email" in d    # False</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>6.5 增加和修改</h2><pre class=wp-block-code><code>d = {"name": "张三"}
+
+d["age"] = 25
+print(d)    # {'name': '张三', 'age': 25}</code></pre><p>如果键已经存在，会覆盖原来的值：</p><pre class=wp-block-code><code>d["age"] = 26
+print(d)    # {'name': '张三', 'age': 26}</code></pre><p>批量更新：</p><pre class=wp-block-code><code>d.update({"city": "北京", "age": 27})
+
+print(d)    # {'name': '张三', 'age': 27, 'city': '北京'}</code></pre><p><code>setdefault()</code>：如果键不存在才设置，存在则不修改。</p><pre class=wp-block-code><code>d = {"name": "张三"}
+
+d.setdefault("name", "李四")
+d.setdefault("age", 25)
+
+print(d)    # {'name': '张三', 'age': 25}</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>6.6 删除</h2><pre class=wp-block-code><code>d = {"name": "张三", "age": 25, "city": "北京"}
+
+del d["city"]
+
+age = d.pop("age")
+print(age)    # 25
+
+d.clear()
+print(d)      # {}</code></pre><p><code>popitem()</code> 会删除并返回最后一个键值对：</p><pre class=wp-block-code><code>d = {"name": "张三", "age": 25}
+
+item = d.popitem()
+
+print(item)</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>6.7 获取所有键、值、键值对</h2><pre class=wp-block-code><code>d = {"name": "张三", "age": 25}
+
+d.keys()      # dict_keys(['name', 'age'])
+d.values()    # dict_values(['张三', 25])
+d.items()     # dict_items([('name', '张三'), ('age', 25)])</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>6.8 遍历字典</h2><p>最常用的是遍历键值对：</p><pre class=wp-block-code><code>d = {"name": "张三", "age": 25, "city": "北京"}
+
+for key, value in d.items():
+    print(f"{key}: {value}")</code></pre><p>输出：</p><pre class=wp-block-code><code>name: 张三
+age: 25
+city: 北京</code></pre><p>只遍历键：</p><pre class=wp-block-code><code>for key in d:
+    print(key)</code></pre><p>或者：</p><pre class=wp-block-code><code>for key in d.keys():
+    print(key)</code></pre><p>只遍历值：</p><pre class=wp-block-code><code>for value in d.values():
+    print(value)</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>6.9 字典推导式</h2><pre class=wp-block-code><code>squares = {x: x ** 2 for x in range(5)}
+
+print(squares)</code></pre><p>输出：</p><pre class=wp-block-code><code>{0: 0, 1: 1, 2: 4, 3: 9, 4: 16}</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>6.10 嵌套字典</h2><p>字典的值也可以是另一个字典。</p><pre class=wp-block-code><code>students = {
+    "001": {"name": "张三", "score": 95},
+    "002": {"name": "李四", "score": 88},
+}</code></pre><p>逐层取值：</p><pre class=wp-block-code><code>students["001"]["name"]       # "张三"
+students["002"]["score"]      # 88</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>6.11 字典排序</h2><pre class=wp-block-code><code>d = {"banana": 3, "apple": 1, "cherry": 2}</code></pre><p>按键排序：</p><pre class=wp-block-code><code>new_d = dict(sorted(d.items()))
+
+print(new_d)    # {'apple': 1, 'banana': 3, 'cherry': 2}</code></pre><p>按值排序：</p><pre class=wp-block-code><code>new_d = dict(sorted(d.items(), key=lambda x: x[1]))
+
+print(new_d)    # {'apple': 1, 'cherry': 2, 'banana': 3}</code></pre><p>按值降序排序：</p><pre class=wp-block-code><code>new_d = dict(sorted(d.items(), key=lambda x: x[1], reverse=True))
+
+print(new_d)    # {'banana': 3, 'cherry': 2, 'apple': 1}</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h1 class=wp-block-heading>七、实战小案例</h1><p>下面用几个简单案例，把前面学过的知识串起来。</p><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>案例 1：单词计数器</h2><p>统计一段文本中每个单词出现的次数。</p><pre class=wp-block-code><code>text = "apple banana apple cherry banana apple"
+
+words = text.split()
+
+count = {}
+
+for word in words:
+    count[word] = count.get(word, 0) + 1
+
+print(count)</code></pre><p>输出：</p><pre class=wp-block-code><code>{'apple': 3, 'banana': 2, 'cherry': 1}</code></pre><p>核心思路：</p><pre class=wp-block-code><code>count.get(word, 0)</code></pre><p>如果单词存在，取出原来的次数；如果不存在，默认次数为 <code>0</code>。</p><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>案例 2：成绩管理系统</h2><p>计算每个学生的平均分。</p><pre class=wp-block-code><code>students = {
+    "张三": [90, 85, 92],
+    "李四": [78, 88, 95],
+    "王五": [65, 70, 80],
+}
+
+for name, scores in students.items():
+    avg = sum(scores) / len(scores)
+    print(f"{name}的平均分：{avg:.1f}")</code></pre><p>输出：</p><pre class=wp-block-code><code>张三的平均分：89.0
+李四的平均分：87.0
+王五的平均分：71.7</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>案例 3：提取文件名和后缀</h2><pre class=wp-block-code><code>filename = "photo_2024.jpg"
+
+name, ext = filename.rsplit(".", 1)
+
+print(f"文件名：{name}")
+print(f"后缀：{ext}")</code></pre><p>输出：</p><pre class=wp-block-code><code>文件名：photo_2024
+后缀：jpg</code></pre><p><code>rsplit(".", 1)</code> 表示从右边开始，只分割一次。</p><p>如果文件名中可能没有后缀，可以这样写：</p><pre class=wp-block-code><code>filename = "photo_2024.jpg"
+
+if "." in filename:
+    name, ext = filename.rsplit(".", 1)
+else:
+    name, ext = filename, ""
+
+print(f"文件名：{name}")
+print(f"后缀：{ext}")</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>案例 4：判断回文</h2><p>回文是正着读和反着读都一样的字符串。</p><pre class=wp-block-code><code>s = "abcba"
+
+if s == s[::-1]:
+    print("是回文")
+else:
+    print("不是回文")</code></pre><p>输出：</p><pre class=wp-block-code><code>是回文</code></pre><p>中文也可以：</p><pre class=wp-block-code><code>s = "上海自来水来自海上"
+
+if s == s[::-1]:
+    print("是回文")
+else:
+    print("不是回文")</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>案例 5：找出最高分学生</h2><pre class=wp-block-code><code>scores = {
+    "张三": 90,
+    "李四": 80,
+    "王五": 95,
+}
+
+top_student = max(scores, key=scores.get)
+
+print(f"最高分学生：{top_student}")
+print(f"最高分：{scores[top_student]}")</code></pre><p>输出：</p><pre class=wp-block-code><code>最高分学生：王五
+最高分：95</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h1 class=wp-block-heading>八、练习题</h1><p>学完之后，可以尝试完成下面几个练习。</p><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>练习 1：判断闰年</h2><p>输入一个年份，判断是否为闰年。</p><p>示例：</p><pre class=wp-block-code><code>输入：2024
+输出：是闰年</code></pre><p>提示：</p><pre class=wp-block-code><code>year = int(input("请输入年份："))</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>练习 2：统计单词次数</h2><p>给定一句英文，统计每个单词出现的次数。</p><p>示例：</p><pre class=wp-block-code><code>text = "hello python hello world"</code></pre><p>期望输出：</p><pre class=wp-block-code><code>{'hello': 2, 'python': 1, 'world': 1}</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>练习 3：筛选偶数</h2><p>给定列表：</p><pre class=wp-block-code><code>nums = [3, 1, 4, 1, 5, 9, 2, 6]</code></pre><p>输出其中所有偶数：</p><pre class=wp-block-code><code>[4, 2, 6]</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>练习 4：找出最高分</h2><p>给定字典：</p><pre class=wp-block-code><code>scores = {
+    "张三": 90,
+    "李四": 80,
+    "王五": 95,
+}</code></pre><p>找出最高分学生和对应分数。</p><hr class="wp-block-separator has-alpha-channel-opacity"><h2 class=wp-block-heading>练习 5：判断回文</h2><p>判断下面字符串是否为回文：</p><pre class=wp-block-code><code>s = "上海自来水来自海上"</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h1 class=wp-block-heading>九、万能速查表</h1><pre class=wp-block-code><code>╔════════════════════════════════════════════════════════════╗
+║                    Python 基础语法速查                    ║
+╠════════════════════════════════════════════════════════════╣
+║                                                            ║
+║  变量        x = 10                                        ║
+║  输出        print("hello")                                ║
+║  输入        input("请输入：")                              ║
+║  类型        type(x) / isinstance(x, int)                  ║
+║                                                            ║
+║  ─────────────────────────────────────────                 ║
+║                                                            ║
+║  比较        ==  !=  >  <  >=  <=                          ║
+║  逻辑        and（并且） or（或者） not（取反）              ║
+║  布尔        True（真） False（假）                         ║
+║                                                            ║
+║  ─────────────────────────────────────────                 ║
+║                                                            ║
+║  运算符      +  -  *  /  //（整除）  %（取余）  **（幂）    ║
+║                                                            ║
+║  ─────────────────────────────────────────                 ║
+║                                                            ║
+║  判断        if ... elif ... else                          ║
+║  循环        for x in ... / while 条件                     ║
+║                                                            ║
+║  ─────────────────────────────────────────                 ║
+║                                                            ║
+║  字符串      "hello"    不可变                              ║
+║  取值        s[0]  s[-1]  s[1:5]  s[::-1]                  ║
+║  方法        find replace split strip upper lower          ║
+║  格式化      f"我叫{name}，今年{age}岁"                     ║
+║  包含        in / not in                                   ║
+║                                                            ║
+║  ─────────────────────────────────────────                 ║
+║                                                            ║
+║  列表        [1, 2, 3]    可变                              ║
+║  增加        append insert extend                          ║
+║  删除        remove pop clear del                          ║
+║  修改        lst[i] = 新值                                  ║
+║  排序        sort sorted reverse                           ║
+║  推导式      [x ** 2 for x in range(5)]                    ║
+║                                                            ║
+║  ─────────────────────────────────────────                 ║
+║                                                            ║
+║  元组        (1, 2, 3)    不可变                            ║
+║  单元素      (1,)                                           ║
+║  解包        a, b, c = (1, 2, 3)                            ║
+║  交换        a, b = b, a                                    ║
+║                                                            ║
+║  ─────────────────────────────────────────                 ║
+║                                                            ║
+║  集合        {1, 2, 3}    无序、不重复                       ║
+║  空集合      set()                                          ║
+║  添加        s.add(x)                                       ║
+║  删除        s.remove(x) / s.discard(x)                    ║
+║  运算        | 并集   & 交集   - 差集   ^ 对称差集          ║
+║                                                            ║
+║  ─────────────────────────────────────────                 ║
+║                                                            ║
+║  字典        {"key": value}                                ║
+║  取值        d["key"] / d.get("key", 默认值)                ║
+║  增改        d["key"] = value / d.update({})               ║
+║  删除        del d["key"] / d.pop("key")                   ║
+║  遍历        for k, v in d.items()                         ║
+║  推导式      {k: v for ...}                                ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝</code></pre><hr class="wp-block-separator has-alpha-channel-opacity"><h1 class=wp-block-heading>十、总结</h1><p>本文整理了 Python 入门阶段最常用的数据类型和基础操作。</p><figure class=wp-block-table><table class=has-fixed-layout><thead><tr><th>章节</th><th>一句话总结</th></tr></thead><tbody><tr><td>数据类型</td><td>常见类型包括 <code>int</code>、<code>float</code>、<code>bool</code>、<code>str</code>、<code>list</code>、<code>tuple</code>、<code>set</code>、<code>dict</code></td></tr><tr><td>逻辑值</td><td><code>True / False</code>、<code>and / or / not</code>，零、空、None 通常为假</td></tr><tr><td>字符串</td><td>一串文本，<strong>不可变</strong>，支持索引、切片和常用方法</td></tr><tr><td>列表</td><td>用 <code>[]</code> 表示，<strong>可变</strong>，适合存储经常变化的数据</td></tr><tr><td>元组</td><td>用 <code>()</code> 表示，<strong>不可变</strong>，适合存储固定数据</td></tr><tr><td>集合</td><td>用 <code>{}</code> 或 <code>set()</code> 表示，特点是无序、不重复</td></tr><tr><td>字典</td><td>用键值对存储数据，通过键快速查找值</td></tr></tbody></table></figure><p>最后用几句话总结：</p><pre class=wp-block-code><code>字符串：处理文本
+列表：存一组可变数据
+元组：存一组固定数据
+集合：去重和集合运算
+字典：用键找值
+布尔值：控制程序判断</code></pre><p>编程最好的学习方式就是：</p><blockquote class=wp-block-quote><p><strong>多写、多练、多报错、多总结。</strong></p></blockquote><p>不要怕报错。<br>每一个错误，都是你真正理解 Python 的机会。</p><hr class="wp-block-separator has-alpha-channel-opacity"><p>如果这篇文章对你有帮助，欢迎点赞收藏 👍<br>有问题也可以在评论区留言交流。</p><p></p></div><div id=crumbs>转载请注明原文链接：<a href=/>首页</a> > <a href=/categories/%E6%97%A5%E5%B8%B8/ rel="category tag">日常</a> > <span class=current>Python 基础入门：数据类型、逻辑值、字符串、列表、元组与字典</span></div><div class=reward><span>赏</span><ul><li><img src=/images/reward/wechat.jpg alt=微信打赏>微信打赏</li></ul></div><footer class=post-footer><div class=post-footer-lincenses><a href=https://creativecommons.org/licenses/by-nc-sa/4.0/ target=_blank rel="nofollow noopener noreferrer">本站内容遵循知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议</a></div><div class=post-tags></div><div class=post-like><a href=javascript:; data-action=ding data-id=1181 class=specsZan><i class=iconfont>&#xe635;</i> <span class=count>0</span></a></div><div class=post-share><ul class=sharehidden><li><a href="https://service.weibo.com/share/share.php?url=https%3a%2f%2flansepeach.github.io%2farchives%2f1181%2f&title=Python%20%e5%9f%ba%e7%a1%80%e5%85%a5%e9%97%a8%ef%bc%9a%e6%95%b0%e6%8d%ae%e7%b1%bb%e5%9e%8b%e3%80%81%e9%80%bb%e8%be%91%e5%80%bc%e3%80%81%e5%ad%97%e7%ac%a6%e4%b8%b2%e3%80%81%e5%88%97%e8%a1%a8%e3%80%81%e5%85%83%e7%bb%84%e4%b8%8e%e5%ad%97%e5%85%b8" target=_blank rel="noopener noreferrer" class=s-sina title=分享到新浪微博><i class="iconfont sina">&#xe623;</i></a></li><li><a href="https://connect.qq.com/widget/shareqq/index.html?url=https%3a%2f%2flansepeach.github.io%2farchives%2f1181%2f&title=Python%20%e5%9f%ba%e7%a1%80%e5%85%a5%e9%97%a8%ef%bc%9a%e6%95%b0%e6%8d%ae%e7%b1%bb%e5%9e%8b%e3%80%81%e9%80%bb%e8%be%91%e5%80%bc%e3%80%81%e5%ad%97%e7%ac%a6%e4%b8%b2%e3%80%81%e5%88%97%e8%a1%a8%e3%80%81%e5%85%83%e7%bb%84%e4%b8%8e%e5%ad%97%e5%85%b8" target=_blank rel="noopener noreferrer" class=s-qq title=分享给QQ好友><i class="iconfont qq">&#xe621;</i></a></li><li><a href=javascript:void(0); onclick='alert("微信分享功能需要您在微信客户端内点击右上角菜单进行分享哦~")' class=s-weixin title=分享到微信><i class="iconfont wechat">&#xe61e;</i></a></li><li><a href="https://www.douban.com/share/service?href=https%3a%2f%2flansepeach.github.io%2farchives%2f1181%2f&name=Python%20%e5%9f%ba%e7%a1%80%e5%85%a5%e9%97%a8%ef%bc%9a%e6%95%b0%e6%8d%ae%e7%b1%bb%e5%9e%8b%e3%80%81%e9%80%bb%e8%be%91%e5%80%bc%e3%80%81%e5%ad%97%e7%ac%a6%e4%b8%b2%e3%80%81%e5%88%97%e8%a1%a8%e3%80%81%e5%85%83%e7%bb%84%e4%b8%8e%e5%ad%97%e5%85%b8" target=_blank rel="noopener noreferrer" class=s-douban title=分享到豆瓣><i class="iconfont douban">&#xe614;</i></a></li><li><a href="https://twitter.com/intent/tweet?url=https%3a%2f%2flansepeach.github.io%2farchives%2f1181%2f&text=Python%20%e5%9f%ba%e7%a1%80%e5%85%a5%e9%97%a8%ef%bc%9a%e6%95%b0%e6%8d%ae%e7%b1%bb%e5%9e%8b%e3%80%81%e9%80%bb%e8%be%91%e5%80%bc%e3%80%81%e5%ad%97%e7%ac%a6%e4%b8%b2%e3%80%81%e5%88%97%e8%a1%a8%e3%80%81%e5%85%83%e7%bb%84%e4%b8%8e%e5%ad%97%e5%85%b8" target=_blank rel="noopener noreferrer" class=s-twitter title="分享到 X (原Twitter)"><i class=x-icon>X</i></a></li><li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2flansepeach.github.io%2farchives%2f1181%2f" target=_blank rel="noopener noreferrer" class=s-facebook title=分享到Facebook><i class="iconfont facebook">&#xe62b;</i></a></li><li><a href="mailto:?subject=分享文章：Python%20%e5%9f%ba%e7%a1%80%e5%85%a5%e9%97%a8%ef%bc%9a%e6%95%b0%e6%8d%ae%e7%b1%bb%e5%9e%8b%e3%80%81%e9%80%bb%e8%be%91%e5%80%bc%e3%80%81%e5%ad%97%e7%ac%a6%e4%b8%b2%e3%80%81%e5%88%97%e8%a1%a8%e3%80%81%e5%85%83%e7%bb%84%e4%b8%8e%e5%ad%97%e5%85%b8&body=我发现了一篇很棒的文章《Python%20%e5%9f%ba%e7%a1%80%e5%85%a5%e9%97%a8%ef%bc%9a%e6%95%b0%e6%8d%ae%e7%b1%bb%e5%9e%8b%e3%80%81%e9%80%bb%e8%be%91%e5%80%bc%e3%80%81%e5%ad%97%e7%ac%a6%e4%b8%b2%e3%80%81%e5%88%97%e8%a1%a8%e3%80%81%e5%85%83%e7%bb%84%e4%b8%8e%e5%ad%97%e5%85%b8》，链接是：https%3a%2f%2flansepeach.github.io%2farchives%2f1181%2f" rel="noopener noreferrer" class=s-email title=通过邮件分享><i class="iconfont email">&#xe7ab;</i></a></li></ul><i class="iconfont show-share">&#xe61f;</i></div></footer></article><section class="post-squares nextprev"><a href=/archives/1165/ class="full previous"><div class=background style="background-image:url('')"></div><span class=label>上一篇文章</span><div class=info><h3>小米 8E 解锁、救砖及 MiFlash 线刷小白教程</h3><hr></div></a><a href=/archives/1269/ class="full next"><div class=background style="background-image:url('')"></div><span class=label>下一篇文章</span><div class=info><h3>Python 面向对象编程 (OOP) 完全教程</h3><hr></div></a></section><section class=author-profile><div class=info itemprop=author itemscope itemtype=http://schema.org/Person><a href=/ class="profile gravatar"><img src=/images/avatar.jpg itemprop=image alt=lansepeach></a><div class=meta><span class=title>Author</span><h3 itemprop=name><a href=/ itemprop=url rel=author>lansepeach</a></h3></div></div><hr><div class=author_local><i class=iconfont>&#xe622;</i> AnHui.HuaiNan</div><p><i class=iconfont>&#xe638;</i>我很感谢那些爱过我的人.</p></section><div id=tocContainer class=toc-container aria-label=文章目录><h4><span class=toc-title-text>文章目录</span><button type=button class=toc-toggle-btn data-toggle-toc aria-label=收起目录>‹</button></h4><ul id=tocList></ul></div></main></div><section id=comments class=comments><div class=comments-main><h3 id=comments-list-title>Comments | <span class=noticom><a href=/archives/1181/#comments>0 条评论</a></span></h3><div id=loading-comments><span></span></div><p class=no-comments>暂无评论</p></div></section></div><footer id=colophon class=site-footer role=contentinfo><div class=site-info>Copyright © 2026 . All rights reserved.
+<span class=sep>| <a href=/>蓝色peach's blog.</a> | </span>Theme by <a href=https://github.com/lansepeach/hugo-akina-starter rel=nofollow target=_blank>Hugo Akina Starter</a>. | Powered by <a href=https://gohugo.io/ target=_blank rel=nofollow>Hugo</a>.<br><p>WebSite
+| <a href=http://beian.miit.gov.cn/ rel=nofollow target=_blank>皖ICP备17006084号-2</a>
+|<a href=https://jk.lansepeach.cn/ rel=nofollow target=_blank>服务器监控</a>
+<a href=/ditu target=_blank>| 网站地图 </a>|</p><div class=footertext><p><span id=timeDate data-start-date=2016-10-04>载入天数...</span><span id=times>载入时分秒...</span></p><p><a href="https://www.upyun.com/?utm_source=lianmeng&utm_medium=referral" target=_blank rel=nofollow><img border=0 title=又拍云，提供CDN服务 alt=又拍云，提供CDN服务 src=/images/upyun-footer.png></a></p></div></div></footer></div></section><div class=search-overlay id=searchOverlay role=dialog aria-modal=true aria-labelledby=searchTitle aria-hidden=true><div class=search-dialog><h2 id=searchTitle class=screen-reader-text>站内搜索</h2><button class=search-close type=button data-toggle-search aria-label=关闭搜索>×</button>
+<input id=searchInput type=search placeholder="输入后按回车搜索 ..." autocomplete=off aria-label=搜索关键词><div id=searchResults class=search-results role=status aria-live=polite></div></div></div><script>(function(){var e,s,o,i,t=document.documentElement;if(!t.classList.contains("font-gated"))return;e=!1;function n(){if(e)return;e=!0,t.classList.remove("font-loading"),setTimeout(function(){document.querySelectorAll(".site-font-loader").forEach(function(e){e.remove()})},360)}s=new Promise(function(e){document.readyState==="complete"?e():window.addEventListener("load",e,{once:!0})}),o=document.fonts&&document.fonts.ready?document.fonts.ready.catch(function(){}):Promise.resolve(),i=new Promise(function(e){setTimeout(e,4500)}),Promise.race([Promise.all([s,o]),i]).then(n),window.addEventListener("pageshow",function(e){e.persisted&&n()})})()</script><script src=/js/main.min.js defer></script></body></html>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>树莓派 on 蓝色peach's blog</title><link>https://lansepeach.github.io/categories/%E6%A0%91%E8%8E%93%E6%B4%BE/</link><description>Recent content in 树莓派 on 蓝色peach's blog</description><generator>Hugo</generator><language>zh-Hans</language><lastBuildDate>Sun, 15 Mar 2020 20:16:26 +0800</lastBuildDate><atom:link href="https://lansepeach.github.io/categories/%E6%A0%91%E8%8E%93%E6%B4%BE/index.xml" rel="self" type="application/rss+xml"/><item><title>【转载】hexo史上最全搭建教程</title><link>https://lansepeach.github.io/archives/522/</link><pubDate>Sun, 15 Mar 2020 20:16:26 +0800</pubDate><guid>https://lansepeach.github.io/archives/522/</guid><description>&lt;p>花了几天搭建了个网站，先上链接，欢迎来访：fangzh的个人博客&lt;/p>
+&lt;p>现在市面上的博客很多，如CSDN，博客园，简书等平台，可以直接在上面发表，用户交互做的好，写的文章百度也能搜索的到。缺点是比较不自由，会受到平台的各种限制和恶心的广告。&lt;/p>
+&lt;p>而自己购买域名和服务器，搭建博客的成本实在是太高了，不光是说这些购买成本，单单是花力气去自己搭这么一个网站，还要定期的维护它，对于我们大多数人来说，实在是没有这样的精力和时间。&lt;/p></description></item><item><title>我怀疑有人攻击我的树莓派，但是我没有证据</title><link>https://lansepeach.github.io/archives/517/</link><pubDate>Wed, 14 Aug 2019 19:18:00 +0800</pubDate><guid>https://lansepeach.github.io/archives/517/</guid><description>&lt;h2>就在昨天，我发现我的博客打不开了&lt;/h2>
+&lt;p>然后我发现打开我的源站发现是服务器错误？原因是服务器压力太大或者是中病毒？然后我重启了一下我的服务器，然后就打不开了。。。就打不开了，服务器就打不开了&lt;/p>
+&lt;h3>然后我重新烧录了系统，安装环境并把端口限制，只开通几个端口暴露在外网&lt;/h3></description></item><item><title>今天也是多灾多难的一天</title><link>https://lansepeach.github.io/archives/516/</link><pubDate>Mon, 22 Jul 2019 11:09:00 +0800</pubDate><guid>https://lansepeach.github.io/archives/516/</guid><description>&lt;h2>因为今天装小米空调c1&lt;/h2>
+&lt;p>所以我整理我的电脑桌挪个位置，方便安装空调，我嫌麻烦直接就按电源就关闭树莓派了，结果安装空调之后发现网站打不开了，我还以为是ip没解析过来，我用本地ip试了一下还是打不开，后来用ssh才知道是Linux文件系统变成只读了，我找了半天终于找到了&lt;a target="_blank" href="https://www.cnblogs.com/reddusty/p/4761349.html" rel="nofollow">这个大佬&lt;/a>写的方法，对大佬感激不尽。&lt;/p></description></item><item><title>恭喜本站成功的坚持下来了</title><link>https://lansepeach.github.io/archives/515/</link><pubDate>Wed, 17 Jul 2019 04:13:00 +0800</pubDate><guid>https://lansepeach.github.io/archives/515/</guid><description>&lt;h2>7月8号是一个非常危险的日子&lt;/h2>
+&lt;p>因为那天是我的网站在腾讯云服务器的最后一天，没错，就是腾讯云一块钱一个月的学生机到期了，然后我无力支付高额的服务器费用只能忍痛关闭网站。&lt;/p>
+&lt;p>但是我坚持了下来！&lt;/p>
+&lt;p>我运用我之前购买的树莓派来当作服务器，用我学到的东西，经过近10天的努力，成功把网站继续运行了下来&lt;/p></description></item><item><title>【转载】Akina for Typecho 使用介绍</title><link>https://lansepeach.github.io/archives/514/</link><pubDate>Wed, 17 Jul 2019 04:07:00 +0800</pubDate><guid>https://lansepeach.github.io/archives/514/</guid><description>&lt;p style="font-family: miranafont, "color:#565656; background-color: #ffffff;">本篇文章我将介绍如何去更好的了解使用 Akina for Typecho 模板，感受它独特的灵魂和魅力。&lt;/p>
+&lt;h2 style="color: #737373; font-size: 20px; font-family: miranafont, "background-color:#FFFFFF;">使用前我应该做什么&lt;/h2>
+&lt;p style="font-family: miranafont, "color:#565656; background-color: #ffffff;">&lt;span style="text-decoration: line-through;">请将akina\images\avatar.jpg替换为自己头像&lt;/span> 全局使用QQ头像
+将Akina\images\donate内收款图片替换为自己的收款码，（当然不替换也行）
+&lt;span style="text-decoration: line-through;">在后台设置-评论 允许使用&lt;img src="">标签 ，否则将不能正常使用表情。&lt;/span>
+主题层面关闭反垃圾保护、启用分页、将第一页作为默认显示、将较新的的评论显示在前面。
+主题层面评论允许img标签&lt;/p>
+&lt;h2 style="color: #737373; font-size: 20px; font-family: miranafont, "background-color:#FFFFFF;">关于表情&lt;/h2>
+&lt;p style="font-family: miranafont, "color:#565656; background-color: #ffffff;">因为每个人的域名都是不一样的，为了适应这个，表情链接不能够写死。
+博主修改了相关js使其自动获取网站地址，但是这样改完后仅且只能使用图标包，即“img”标签，&lt;/p>
+&lt;h3 style="color: #6d6c6c; background: #F9F9F9; font-weight: normal; font-size: 16px; font-family: miranafont, ";">主题自带一种表情包，可仿照其格式自行添加表情。&lt;/h3>
+&lt;h2 style="color: #737373; font-size: 20px; font-family: miranafont, "background-color:#FFFFFF;">主页（hmoe.php）设置&lt;/h2>
+&lt;p style="font-family: miranafont, "color:#565656; background-color: #ffffff;">Akina 提供了一个独特的首页页面
+在博客后台-设置-阅读-站点首页
+选择直接调用 hmoe.php模板文件，并勾选 同时将文章列表页路径更改为/blog（当然可以改成其他的，但要同时修改模板里路径home.php）&lt;/p>
+&lt;h2 style="color: #737373; font-size: 20px; font-family: miranafont, "background-color:#FFFFFF;">其他页面&lt;/h2>
+&lt;p style="font-family: miranafont, "color:#565656; background-color: #ffffff;">友链必须为links.html结尾。
+关于必须为about.html结尾。
+留言必须为message.html结尾。
+归档必须为archives.html结尾。
+并选择对应文章模板，由于主题写死了导航栏的独立页面链接，请提前配置好伪静态。&lt;/p>
+&lt;h2 style="color: #737373; font-size: 20px; font-family: miranafont, "background-color:#FFFFFF;">友链写法&lt;/h2>
+&lt;pre>!!!&lt;br/>&lt;div class="links">
+    &lt;ul class="link-items fontSmooth">
+        &lt;li class="link-item">&lt;a class="link-item-inner effect-apollo" href="http://zhebk.cn/" title="我们，渺小到不可一世。" target="_blank" >&lt;span class="sitename">纸盒博客&lt;/span>&lt;div class="linkdes">我们，渺小到不可一世。&lt;/div>&lt;/a>&lt;/li>
+        ......    &lt;/ul>&lt;/div>!!!&lt;/pre>
+&lt;h2 style="color: #737373; font-size: 20px; font-family: miranafont, "background-color:#FFFFFF;">画廊图片写法&lt;/h2>
+&lt;pre>!!!&lt;a href="大图片地址" alt="说明" title="标题">&lt;img class="aligncenter" src="小图片地址" alt="说明">&lt;/a>!!!&lt;/pre>
+&lt;h2 style="color: #737373; font-size: 20px; font-family: miranafont, "background-color:#FFFFFF;">下载按钮写法&lt;/h2>
+&lt;pre>!!!&lt;p>&lt;a id="download_link" class="download" href="下载url" rel="external" target="_blank" title="下载地址">  &lt;span>&lt;i class="iconfont icon-download">&lt;/i>点击下载&lt;/span>&lt;/a>&lt;/p>!!!&lt;/pre>
+&lt;h2 style="color: #737373; font-size: 20px; font-family: miranafont, "background-color:#FFFFFF;">文章里标签样式&lt;/h2>
+&lt;h2 style="color: #737373; font-size: 20px; font-family: miranafont, "background-color:#FFFFFF;">H2标签 Markdown表示方法两个#&lt;/h2>
+&lt;h3 style="color: #6d6c6c; background: #F9F9F9; font-weight: normal; font-size: 16px; font-family: miranafont, ";">H3标签 Markdown表示方法三个#&lt;/h3>
+&lt;h4 style="background: #FFF6B5; color: #737373; font-weight: normal; font-family: miranafont, ";">H4标签 Markdown表示方法四个#&lt;/h4>
+&lt;h5 style="background: #C8E6FB; color: #737373; font-weight: normal; font-size: 16px; font-family: miranafont, ";">H5标签 Markdown表示方法五个#&lt;/h5>
+&lt;h2 style="color: #737373; font-size: 20px; font-family: miranafont, "background-color:#FFFFFF;">后台模板设置&lt;/h2>
+&lt;p style="font-family: miranafont, "color:#565656; background-color: #ffffff;">提供网站副标题、DNS预解析加速、CDN镜像加速、备案号 等信息填写&lt;/p>
+&lt;h3 style="color: #6d6c6c; background: #F9F9F9; font-weight: normal; font-size: 16px; font-family: miranafont, ";">特别注意 使用CDN镜像加速时&lt;/h3>
+&lt;p style="font-family: miranafont, "color:#565656; background-color: #ffffff;">请在CDN服务商提供的空间内创建AkinaCDN文件夹，然后将主题目录的css、fonts、images、js文件夹及其下文件完整上传。
+最后在后台模板设置按提示填写域名即可。
+提示：劣质CDN甚至会拖慢网站的速度，CDN付费用户注意，该操作会让你的钱包遭受不可逆的降维打击。&lt;/p>
+&lt;h2 style="color: #737373; font-size: 20px; font-family: miranafont, "background-color:#FFFFFF;">使用技巧&lt;/h2>
+&lt;p style="font-family: miranafont, "color:#565656; background-color: #ffffff;">在文章编辑里添加自定义字段 img 后面跟图片链接。可自定义页面(除了归档)的顶部图片,默认随机使用Akina\images\postbg下图片。
+在文章编辑里添加自定义字段 dt 后面不填。可开启动态式文章展示样式。使用动态样式时，文章首页不会看见标题，默认显示文章的前70个字符，可使用</description></item><item><title>让树莓派开机并且后台启动ngrok</title><link>https://lansepeach.github.io/archives/412/</link><pubDate>Thu, 04 Oct 2018 16:05:29 +0800</pubDate><guid>https://lansepeach.github.io/archives/412/</guid><description>&lt;p>sudo chmod +x /etc/rc.local sudo nano /etc/rc.local&lt;/p>
+&lt;p>然后再里面加入&lt;/p>
+&lt;p>cd /home/pi/ &amp;amp;&amp;amp; nohup ./ngrok -config ngrok.cfg start tunnel1 tunnel2&lt;/p>
+&lt;p>&amp;nbsp;&lt;/p></description></item><item><title>使用Ngrok实现内网穿透服务 ssh等服务 转载</title><link>https://lansepeach.github.io/archives/409/</link><pubDate>Thu, 04 Oct 2018 16:03:56 +0800</pubDate><guid>https://lansepeach.github.io/archives/409/</guid><description>&lt;div>
+&lt;div>
+&lt;p># 使用Ngrok实现内网穿透服务&lt;/p>
+&lt;p>tags： 网络 Linux ngrok&lt;/p>
+&lt;hr />
+&lt;h2>ngrok是什么？&lt;/h2>
+&lt;p>ngrok是一个能够实现不能直接与外网沟通的设备，通过外网服务器的转发实现自我服务器化的软件，也就是不需要通过路由器的端口映射，就能实现内网设备向外网暴露端口的软件。&lt;/p>
+&lt;h2>实现ngrok服务需要什么？&lt;/h2>
+&lt;p>需要一个能够提供服务的外网服务器，并运行ngrok服务端，它将默认监听4443端口，当内网的机器运行ngrok客户端并连接上服务器时，将通过4443端口进行转发设置，并按设定将指定的端口的数据动作与服务器进行转发。协议上它支持http,https,tcp协议&lt;/p></description></item><item><title>【转载】树莓派3 安装CentOS 7 及连接WiFi</title><link>https://lansepeach.github.io/archives/397/</link><pubDate>Fri, 20 Jul 2018 05:39:41 +0800</pubDate><guid>https://lansepeach.github.io/archives/397/</guid><description>&lt;p>树莓派可以安装CentOS 啦，我就迫不及待的购买了rpi3板，开玩吧！&lt;/p>
+&lt;p>下载系统：&lt;a target="_blank" href="http://mirror.centos.org/altarch/7/isos/armhfp/" rel="nofollow">http://mirror.centos.org/altarch/7/isos/armhfp/&lt;/a>&lt;/p>
+&lt;p>在树莓派实验室（http://shumeipai.nxez.com/）软件下载中下载：&lt;/p>
+&lt;p>SD卡格式化工具SDFormatter&lt;/p>
+&lt;p>镜像烧录工具Win32DiskImager&lt;/p>
+&lt;p>刷入系统。&lt;/p></description></item><item><title>转载【因为怕教程消失特定转载一下】树莓派(RPi) CentOS7扩展内存卡剩余空间</title><link>https://lansepeach.github.io/archives/395/</link><pubDate>Fri, 20 Jul 2018 05:37:48 +0800</pubDate><guid>https://lansepeach.github.io/archives/395/</guid><description>&lt;div class="markdown_views">
+&lt;p>使用CentOS7官网镜像进行烧录的系统大约只占用了2G的空间，但是TF卡却有16G的空间可用，所以调整/root分区空间变的尤为重要，通过本文的例子即可将剩余空间全部回收利用。&lt;/p>
+&lt;h2 id="环境说明">&lt;a target="_blank" name="t0" rel="nofollow">&lt;/a>环境说明&lt;/h2>
+&lt;p>设备：Raspberry Pi 3b&lt;br />
+系统：CentOS-Userland-7-armv7hl-Minimal&lt;br />
+存储：SanDisk Ultra 16GB&lt;/p></description></item></channel></rss>
